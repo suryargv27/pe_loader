@@ -1,0 +1,1 @@
+x86_64-w64-mingw32-g++ -o peloader.exe pe.cpp -lwininet -static-libgcc -static-libstdc++ -static
