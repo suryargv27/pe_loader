@@ -153,6 +153,3 @@ The script generates encrypted C array definitions for use in the loader.
 
 Created for security research and educational purposes.
 
-## Disclaimer
-
-This project is provided for educational and authorized security research only. Unauthorized use of code execution techniques is illegal. Users are responsible for complying with all applicable laws and regulations.
